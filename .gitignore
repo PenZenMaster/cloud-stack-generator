@@ -103,3 +103,13 @@ docs/webgen.txt
 # Windows artifact files
 nul
 /data/
+
+# Client-specific data (never commit client configs, exports or crawls)
+config/clients/*
+!config/clients/.gitkeep
+config/products/*.csv
+docs/canonicals_*.csv
+external_code/product-import-with-schema/
+external_code/product-import-with-schema.zip
+# Claude Code local overrides (machine-specific)
+.claude/settings.local.json
